@@ -32,6 +32,11 @@ Once the main Gem is installed, all Dangermattic plugins are available in your `
     # Reports a warning if a pull request changing views doesn't have a screenshot
     view_changes_checker.check
     ```
+- `secrets_checker` - Fails when a PR adds a line that looks like a secret, until the author explains it in a comment and adds the override label
+    ```ruby
+    # Turns into a warning once the PR has the `secrets reviewed` label
+    secrets_checker.check_added_secrets(override_label: 'secrets reviewed')
+    ```
 
 All available plugins are defined here: https://github.com/Automattic/dangermattic/tree/trunk/lib/dangermattic/plugins
 
