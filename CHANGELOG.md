@@ -10,7 +10,7 @@ _None_
 
 ### New Features
 
-_None_
+- Added `secrets_checker.check_added_secrets`, which fails when a PR adds a line that looks like a secret (well-known token formats, or a random-looking value assigned to a secret-like name), unless the PR has the given override label, which turns the failure into a warning. [#164]
 
 ### Bug Fixes
 
